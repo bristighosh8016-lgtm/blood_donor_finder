@@ -1,0 +1,6 @@
+{
+  "name": "Blood Donor Finder – India",
+  "description": "India-wide location-based blood donor registry, emergency blood request coordination, and hospital network platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
